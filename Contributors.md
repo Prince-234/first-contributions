@@ -2571,6 +2571,7 @@ Nick -[Daniel G.](https://github.com/dg189149)
 - [shahaza fathima c.t](https://github.com/shahazafathima)
 - Unai Paz
 - [Pavan Sreekar](https://github.com/pavansreekar44)
+- [Prince Pandey](https://github.com/Prince-234)
 - [Milene Araujo](https://github.com/mi-araujooo)
 - [Abhay Choudhary](https://github.com/Abhayrcb?tab=repositories)
 - [Hardik Kumar](https://github.com/hardikRathi)
